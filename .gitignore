@@ -1,0 +1,16 @@
+.idea/
+.vscode/
+.venv/
+.DS_Store
+/venv/
+__pycache__/
+*.db
+*.xlsx
+*.log
+*.csv
+.token
+.env
+do_not_push_me.py
+example.py
+test_mock_services.py
+files/
